@@ -1,0 +1,8 @@
+name: "email_triage"
+version: "1.0.0"
+description: "A real-world environment where an agent categorizes incoming emails based on urgency and context."
+tasks:
+  - easy
+  - medium
+  - hard
+author: "Solo Warrior"
